@@ -456,3 +456,4 @@ The LokiStack reports that some components have not reached the `Ready` state. T
   - Confirm referenced `Secrets` and `ConfigMaps` exist and have correct keys
 - Look into the Pod logs of the component that still not `Ready`:
   - `kubectl -n <namespace> logs <pod>`
+# updated 2021-11-28T11:14:58
