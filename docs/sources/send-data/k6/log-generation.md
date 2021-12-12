@@ -144,3 +144,5 @@ const ratio = 0.8; // 80% Protobuf, 20% JSON
 const conf = loki.Config("http://localhost:3100", 5000, ratio);
 const client = loki.Client(conf);
 ```
+
+# updated 2021-12-12T08:55:55
