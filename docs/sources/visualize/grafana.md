@@ -79,3 +79,5 @@ To configure Loki as a data source via provisioning, refer to the documentation 
 Read more about how to build Grafana Dashboards in [build your first dashboard](https://grafana.com/docs/grafana/latest/getting-started/build-first-dashboard/).
 
 {{< docs/learning-journeys title="Visualize logs in a Grafana Cloud dashboard" url="https://grafana.com/docs/learning-journeys/visualization-logs/" >}}
+
+# updated 2022-02-12T15:28:18
