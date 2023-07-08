@@ -74,3 +74,5 @@ client, err := azblob.NewClient(account, cred, &azblob.ClientOptions{
 	},
 })
 ```
+
+# updated 2023-07-08T06:33:22
