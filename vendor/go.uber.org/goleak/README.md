@@ -72,3 +72,5 @@ No breaking changes will be made to exported APIs before 2.0.
 [cov-img]: https://codecov.io/gh/uber-go/goleak/branch/master/graph/badge.svg
 [cov]: https://codecov.io/gh/uber-go/goleak
 [release]: https://go.dev/doc/devel/release#policy
+
+# updated 2025-12-25T01:05:55
